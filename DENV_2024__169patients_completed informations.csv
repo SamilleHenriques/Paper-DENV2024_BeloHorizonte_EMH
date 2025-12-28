@@ -1,0 +1,409 @@
+ID;Patients;Segment;HCT(%);PLT(10^3/uL);sex;Years;Initial classification;Exit classification;HAS;diabetes;dyslipidemia;heart failure;hypothyroidism;depression;others;ICU or ward;First day of symptons;PCR DENV;PCR MAY/OROV;PCR CHIKV/ZIKV;IgM;IgG;
+1072;1;S-1;29.7;110;M;66;D;B;YES;YES;NO ;NO ;NO ;NO ;DAC, etilismo;icu;2024-05-10;NEG;NEG;NEG;3,3;3,18;0
+462;2;S-1;34.6;51;M;67;C;B;NO ;YES;NO ;NO ;NO ;NO ;etilismo;ward;2024-03-23;DENV1;0;0;5,15;3,81;30
+525;3;S-1;36.6;165;M;70;NC;NC;NO ;NO ;NO ;NO ;NO ;NO ;NO ;icu;NC;NEG;NEG;NEG;5,35;3,03;0
+504;5;S-1;39.5;71;M;16;C;NC;NO ;NO ;NO ;NO ;NO ;NO ;NO ;icu;2024-03-31;DENV1;0;0;6,83;2,4;29
+208;6;S-1;29.0;40;F;48;C;C;NC;NC;NC;NC;YES;NC;NC;ward;2024-03-08;DENV1;0;NEG;8,12;2,89;30
+147;7;S-1;26.7;111;F;58;C;B;YES;NO ;YES;YES;YES;NO;Doença hemorroidaria, asma, IAM em 2018, AVC em 2022;ward;2024-03-06;DENV1;0;NEG;1,94;1,53;33
+161;7;S-2;26.1;94;F;58;C;B;YES;NO ;YES;YES;YES;NO;Doença hemorroidaria, asma, IAM em 2018, AVC em 2022;ward;2024-03-06;NEG;NEG;NEG;5,39;1,89;0
+201;7;S-3;25.1;79;F;58;C;B;YES;NO ;YES;YES;YES;NO;Doença hemorroidaria, asma, IAM em 2018, AVC em 2022;ward;2024-03-06;NEG;NEG;NEG;4,99;3,12;0
+381;8;S-1;34.5;148;F;52;C;B;YES;YES;NO ;NO ;NO ;NO ;NO ;ward;2024-03-21;DENV1;0;0;4,48;3,56;32
+407;8;S-2;33.8;165;F;52;C;B;YES;YES;NO ;NO ;NO ;NO ;NO ;ward;2024-03-21;DENV1;NEG;NEG;4,44;3,64;34
+617;9;S-1;27.3;70;M;55;C;B;NO ;NO ;NO ;NO ;NO ;NO ;NO ;ward;2024-04-01;NEG;NEG;NEG;2,16;3,9;0
+644;9;S-2;38.6;25;M;55;C;B;NO ;NO ;NO ;NO ;NO ;NO ;NO ;ward;2024-04-01;NEG;NEG;NEG;1,99;4,1; 
+666;9;S-3;26.7;78;M;55;C;B;NO ;NO ;NO ;NO ;NO ;NO ;NO ;ward;2024-04-01;Neg;NEG;NEG;1,75;3,66;0
+672;9;S-4;27.3;118;M;55;C;B;NO ;NO ;NO ;NO ;NO ;NO ;NO ;ward;2024-04-01;Neg;NEG;NEG;1,86;3,84;0
+232;10;S-1;41.9;103;M;57;C;B;YES;YES;NO ;NO ;NO ;NO ;DMIR, OBESIDADE;icu;2024-03-11;DENV1;0;NEG;8,09;3,26;33
+82;15;S-1;37.4;81;M;59;C;B;YES;NO ;NO ;NO ;NO ;NO ;"Etilismo; doença hepática de etiologia alcoólica descompensada por infecção por vírus da dengue.";icu;2024-02-29;DENV1;0;NEG;3,22;3,31;33
+39;19;S-1;36.0;61;M;51;B;A;NO ;NO ;NO ;NO ;NO ;NO ;NO ;icu ;2024-03-02;DENV1;0;NEG;2,82;2,81;32
+85;19;S-2;33.7;86;M;51;B;A;NO ;NO ;NO ;NO ;NO ;NO ;NO ;icu ;2024-03-02;NEG;NEG;NEG;2,73;2,64;0
+105;19;S-3;37.6;121;M;51;B;A;NO ;NO ;NO ;NO ;NO ;NO ;NO ;icu ;2024-03-02;DENV1;0;0;5,39;1,83;32
+128;19;S-5;35.5;134;M;51;B;A;NO ;NO ;NO ;NO ;NO ;NO ;NO ;icu ;2024-03-02;NEG;NEG;NEG;4,33;1,41;0
+152;19;S-4;36.2;114;M;51;B;A;NO ;NO ;NO ;NO ;NO ;NO ;NO ;icu ;2024-03-02;DENV1;NEG;NEG;5,33;1,39;35
+189;19;S-6;37.7;155;M;51;B;A;NO ;NO ;NO ;NO ;NO ;NO ;NO ;icu ;2024-03-02;NEG;NEG;NEG;5,7;3,37;0
+18;25;S-1;41.6;82;M;83;B;B;YES;YES;NO ;YES;NO ;NO ;Bloqueio de ramo esquerdo e fibrilação atrial;icu ;2024-02-29;DENV1;0;NEG;3,35;3,66;28
+62;25;S-2;39.8;133;M;83;B;B;YES;YES;NO ;YES;NO ;NO ;Bloqueio de ramo esquerdo e fibrilação atrial;icu ;2024-02-29;DENV1;0;0;3,05;3,34;32
+178;29;S-1;34.8;26;F;87;C;B;NC;NO ;NO ;YES;NO ;YES;Angina;ward ;2024-03-11;DENV1;0;NEG;7,38;1,57;30
+215;29;S-2;34.6;21;F;87;C;B;NC;NO ;NO ;YES;NO ;YES;Angina;ward ;2024-03-11;DENV1;NEG;NEG;7,64;3,5;34
+239;29;S-3;29.5;26;F;87;C;B;NC;NO ;NO ;YES;NO ;YES;Angina;ward ;2024-03-11;NEG;NEG;NEG;6,69;3,6;0
+51;30;S-1;28.1;13;F;32;C;B;NO ;NO ;NO ;NO ;NO ;NO ;Asma;ward ;2024-03-06;DENV1;0;NEG;0,52;1,51;15
+130;30;S-2;35.5;32;F;32;C;B;NO ;NO ;NO ;NO ;NO ;NO ;Asma;ward ;2024-03-06;DENV1;0;NEG;4,23;1,3;21
+162;30;S-3;29.6;48;F;32;C;B;NO ;NO ;NO ;NO ;NO ;NO ;Asma;ward ;2024-03-06;DENV1;NEG;NEG;4,77;1,65;29
+5;31;S-1;33.4;340;F;24;C;A;NO ;NO ;NO ;NO ;NO ;NO ;Asma;icu;2024-02-23;DENV1;0;NEG;3,21;3,08;34
+255;39;S-1;29.6;132;F;60;C;B;NO ;NO ;NO ;NO ;NO ;NO ;NO;ward;2024-03-15;NEG;NEG;NEG;0,21;1,15;0
+24;40;S-1;33.0;37;F;51;C;B;YES;YES;NO ;NO ;NO ;NO ;NC;ward;2024-02-29;DENV1;0;NEG;3,28;3,7;25
+31;40;S-2;33.6;59;F;51;C;B;YES;YES;NO ;NO ;NO ;NO ;NC;ward;2024-02-29;NEG;NEG;NEG;3,29;3,83;0
+196;43;S-1;0;0;M;55;D;Tranferência;NO ;NO ;NO ;NO ;NO ;NO ;Epilepsia;icu;2024-03-15;NEG;NEG;NEG;0,43;2,59;0
+205;46;S-1;32.3;23;F;25;C ;B;NO ;NO ;NO ;NO ;NO ;NO ;Vulnerabilidade social;ward;2024-03-11;DENV1;0;NEG;7,82;1,66;22
+211;46;S-2;32.9;17;F;25;C ;B;NO ;NO ;NO ;NO ;NO ;NO ;Vulnerabilidade social;ward;2024-03-11;DENV1;NEG;NEG;7,73;2,08;26
+230;46;S-3;39.5;23;F;25;C ;B;NO ;NO ;NO ;NO ;NO ;NO ;Vulnerabilidade social;ward;2024-03-11;DENV1;NEG;NEG;7,9;2,23;26
+129;61;S-1;25.6;267;F;54;NC;NC;NO;Sm;NO;NO;NO;NO;"TVP; Síndrome de May-Thumer; úlcera venosa crônica; obesidade; DAC";ward ;NC;DENV1;0;NEG;0,8;1;31
+547;72;S-1;33.6;105;F;26;C;;;;;;;;;ward;NC;NEG;NEG;NEG;0,46;3,12;0
+568;72;S-3;37.7;128;F;26; ;;;;;;;;; ;;NEG;NEG;NEG;1,03;3,02;0
+78;74;S-1;37.3;56;M;68;B;A;NO;NO;NO;NO;NO;NO;Ex-tabagista.;ward ;2024-03-04;DENV1;0;NEG;3,45;2,53;29
+156;74;S-2;38.6;139;M;68;B;A;NO;NO;NO;NO;NO;NO;Ex-tabagista.;ward ;2024-03-04;NEG;NEG;NEG;7,66;1,36;0
+30;75;S-1;38.8;29;M;59;C;B;YES;NO;NO;NO;NO;NO;NO;ward;2024-03-01;DENV1;0;NEG;3,47;3,66;32
+45;75;S-2;38.2;116;M;59;C;B;YES;NO;NO;NO;NO;NO;NO;ward;2024-03-01;Neg;NEG;NEG;3,4;3,24;0
+123;77;S-1;34.6;291;M;47;D;A;NO;NO;NO;NO;NO;NO;Uso de drogas ilícitas;ward ;2024-03-03;DENV1;0;NEG;5,34;1,45;32
+183;78;S-1;29.2;244;M;16;C;NC;NO;NO;NO;NO;NO;NO;Paciente evolui com esplenomegalia, crise alérgica na internação, infarto pulmonar +TEP;icu;2024-02-19;DENV1;0;NEG;6,99;3,4;32
+348;78;S-2;33.3;189;M;16;C;NC;NO;NO;NO;NO;NO;NO;Paciente evolui com esplenomegalia, crise alérgica na internação, infarto pulmonar +TEP;icu;2024-02-19;NEG;NEG;NEG;4,68;4,95;0
+27;81;S-1;29.7;33;M;84;C;B;NO;YES;NO;NO;NO;NO;Delirum hipoativo (encefalite);ward ;2024-02-27;DENV1;0;0;1,49;4,4;29
+91;82;S-1;23.5;154;M;78;C;B;YES;NO;NO;NO;NO;NO;Etilismo;ward ;2024-03-03;DENV1;0;NEG;0,4;3,73;32
+247;85;S-1;32.9;31;F;27;C;B;NO;NO;NO;NO;NO;NO;Bariatrica em 2019;ward ;2024-03-10;DENV1;0;NEG;8,02;2,65;26
+21;91;S-1;45.1;42;M;32;C;B;NC;NC;NC;NC;NC;NC;NC;ward ;2024-03-03;DENV1;0;NEG;3,47;3,31;25
+511;93;S-1;32.7;74;F;45;C;B;NO;YES;NO;NO;NO;NO;NO;ward ;2024-04-01;NEG;NEG;NEG;0,16;3,11;0
+535;93;S-2;29.4;126;F;45;C;B;NO;YES;NO;NO;NO;NO;NO;ward ;2024-04-01;NEG;NEG;NEG;2,84;3,82;0
+104;95;S-1;30.7;40;F;55;C;B;NO;NO;NO;NO;YES;YES;"Osteoporse; tabagismo; DPOC.";ward ;2024-03-09;DENV1;0;NEG;4,21;1,32;24
+122;95;S-2;33.5;53;F;55;C;B;NO;NO;NO;NO;YES;YES;"Osteoporse; tabagismo; DPOC.";ward ;2024-03-09;DENV1;0;0;6,73;1,32;28
+118;97;S-2;31.5;46;F;52;C;B;YES;NO;NO;NO;NO;NO;NO;ward ;2024-03-08;DENV1;0;NEG;7,29;1;25
+120;97;S-1;32.6;49;F;52;C;B;YES;NO;NO;NO;NO;NO;NO;ward ;2024-03-08;DENV1;0;0;6,92;1,11;27
+132;97;S-3;31.6;36;F;52;C;B;YES;NO;NO;NO;NO;NO;NO;ward ;2024-03-08;DENV1;0;0;7,55;1,03;31
+159;97;S-4;33.0;71;F;52;C;B;YES;NO;NO;NO;NO;NO;NO;ward ;2024-03-08;DENV1;NEG;NEG;7,65;2,17;32
+154;98;S-1;31.3;83;F;61;C;B;YES;NO;YES;NO;NO;YES;LES;ward ;2024-03-09;DENV1;0;NEG;6,43;1,3;34
+184;98;S-2;31.8;69;F;61;C;B;YES;NO;YES;NO;NO;YES;LES;ward ;2024-03-09;DENV1;NEG;NEG;7,62;2,77;28
+206;98;S-3;31.7;82;F;61;C;B;YES;NO;YES;NO;NO;YES;LES;ward ;2024-03-09;DENV1;NEG;NEG;8,09;2,9;33
+84;99;S-1;32.7;22;M;46;C;B;NO;NO;NO;NO;NO;NO;Etilismo social;ward ;2024-03-05;DENV1/DENV2;0;NEG;2,18;2,68;34
+253;104;S-1;34.1;96;F;74;B;A;NO;NO;NO;NO;NO;NO;Labirintite;ward ;2024-03-15;DENV1;0;NEG;1,99;3,524476;20
+298;104;S-2;33.4;55;F;74;B;A;NO;NO;NO;NO;NO;NO;Labirintite;ward ;2024-03-15;DENV1;NEG;NEG;2,18;4,68;26
+330;104;S-3;35.6;55;F;74;B;A;NO;NO;NO;NO;NO;NO;Labirintite;ward ;2024-03-15;DENV1;NEG;NEG;8,1;3,47;29
+345;104;S-4;35.1;52;F;74;B;A;NO;NO;NO;NO;NO;NO;Labirintite;ward ;2024-03-15;DENV1;NEG;NEG;9,42;3,81;30
+43;105;S-1;35.0;107;M;58;C;B;YES;NO;YES;NO;NO;NO;Doença renal crônica, Vasculopatia secundária a tabagismo;ward;2024-03-03;DENV1;0;NEG;3,32;3,2;27
+92;105;S-2;33.2;107;M;58;C;B;YES;NO;YES;NO;NO;NO;Doença renal crônica, Vasculopatia secundária a tabagismo;ward;2024-03-03;DENV1;0;0;7,61;1,43;30
+115;105;S-3;33.1;127;M;58;C;B;YES;NO;YES;NO;NO;NO;Doença renal crônica, Vasculopatia secundária a tabagismo;ward;2024-03-03;NEG;NEG;NEG;7,44;1,69;0
+139;105;S-4;28.5;153;M;58;C;B;YES;NO;YES;NO;NO;NO;Doença renal crônica, Vasculopatia secundária a tabagismo;ward;2024-03-03;DENV1;0;0;6,97;1,32;33
+179;105;S-5;31.7;198;M;58;C;B;YES;NO;YES;NO;NO;NO;Doença renal crônica, Vasculopatia secundária a tabagismo;ward;2024-03-03;DENV1;NEG;NEG;6,9;1,68;34
+222;105;S-6;30.0;281;M;58;C;B;YES;NO;YES;NO;NO;NO;Doença renal crônica, Vasculopatia secundária a tabagismo;ward;2024-03-03;NEG;NEG;NEG;7,78;3,34;0
+300;105;S-7;28.0;233;M;58;C;B;YES;NO;YES;NO;NO;NO;Doença renal crônica, Vasculopatia secundária a tabagismo;ward;2024-03-03;NEG;NEG;NEG;9,13;4,51;0
+485;105;S-8;29.5;216;M;58;C;B;YES;NO;YES;NO;NO;NO;Doença renal crônica, Vasculopatia secundária a tabagismo;ward;2024-03-03;NEG;NEG;NEG;6,53;3,39;0
+566;105;S-9;34.9;207;M;58;C;B;YES;NO;YES;NO;NO;NO;Doença renal crônica, Vasculopatia secundária a tabagismo;ward;2024-03-03;NEG;NEG;NEG;5,07;3,79;0
+533;108;S-1;32.0;70;M;37;B;NC;NO;NO;NO;NO;NO;NO;Trauma abdominal;ward;2024-03-31;DENV1;0;0;1,1;3,76;35
+264;111;S-1;40.2;80;M;34;C;A;NO;NO;NO;NO;NO;NO;NO;ward ;2024-03-11;DENV1;0;NEG;8,15;3,4;27
+287;111;S-2;37.7;63;M;34;C;A;NO;NO;NO;NO;NO;NO;NO;ward ;2024-03-11;DENV1;0;NEG;9,37;4,84;30
+319;111;S-3;41.0;115;M;34;C;A;NO;NO;NO;NO;NO;NO;NO;ward ;2024-03-11;NEG;NEG;NEG;9,44;4,61;0
+515;113;S-2;32.5;19;M;43;C;B;NO;NO;NO;NO;NO;NO;"IAM prévio em 2010; usuário de cocaína há 20 anos; História de AVE hemorrágico com quadro de meningite associada em agosto/2023, epilepsia";ward;2024-04-02;DENV1;NEG;NEG;7,05;2,75;28
+44;114;S-1;33.3;84;M;22;C;A;NO;NO;NO;NO;NO;NO;"Pequena quantidade de líquido livre na cavidade abdominal. Moderada quantidade de resíduo fecal em
+alças intestinais.Vesícula biliar contraída.";ward ;2024-03-06;NEG;NEG;NEG;0,81;2,05;0
+632;114;S-2;33.6;153;M;22;C;A;NO;NO;NO;NO;NO;NO;"Pequena quantidade de líquido livre na cavidade abdominal. Moderada quantidade de resíduo fecal em
+alças intestinais.Vesícula biliar contraída.";ward ;2024-03-06;NEG;NEG;NEG;0,37;1,96; 
+669;114;S-3;36.1;178;M;22;C;A;NO;NO;NO;NO;NO;NO;"Pequena quantidade de líquido livre na cavidade abdominal. Moderada quantidade de resíduo fecal em
+alças intestinais.Vesícula biliar contraída.";ward ;2024-03-06;Neg;NEG;NEG;0,85;2,41;0
+675;114;S-5;39.3;178;M;22;C;A;NO;NO;NO;NO;NO;NO;"Pequena quantidade de líquido livre na cavidade abdominal. Moderada quantidade de resíduo fecal em
+alças intestinais.Vesícula biliar contraída.";ward ;2024-03-06;NEG;NEG;NEG;0,23;2,18;0
+732;114;S-4;42.4;215;M;22;C;A;NO;NO;NO;NO;NO;NO;"Pequena quantidade de líquido livre na cavidade abdominal. Moderada quantidade de resíduo fecal em
+alças intestinais.Vesícula biliar contraída.";ward ;2024-03-06;Neg;NEG;NEG;0,18;2,11;0
+13;115;S-1;23.5;123;M;41;C ;B;NO;NO;NO;NO;YES;NO;Fibirlação arterial, neuropatia sequelar, eritema nodoso;icu;2024-02-03;DENV1;0;NEG;1,77;2,95;33
+46;118;S-1;33.6;108;F;25;B;A;NO;NO;NO;NO;NO;NO;NC;ward ;NC;NEG;NEG;NEG;0,18;0,36;0
+53;120;S-1;31.7;87;F;39;C;B;NO;NO;NO;NO;NO;NO;"Obesidade grau I; amnorreia há 4 meses; suspeita de miocardite por dengue; pequeno derrame pleural (sem repercussão respiratória)";ward ;2024-03-01;DENV1/DENV2;0;NEG;3,34;3,45;33
+109;120;S-2;35.7;147;F;39;C;B;NO;NO;NO;NO;NO;NO;"Obesidade grau I; amnorreia há 4 meses; suspeita de miocardite por dengue; pequeno derrame pleural (sem repercussão respiratória)";ward ;2024-03-01;DENV1;0;0;6,67;1,45;32
+142;123;S-1;32.0;121;F;51;C;A;NO;NO;NO;NO;NO;NO;NC;icu;2024-03-07;DENV1;0;0;7,08;1,16;30
+175;123;S-2;35.1;166;F;51;C;A;NO;NO;NO;NO;NO;NO;NC;icu;2024-03-07;NEG;NEG;NEG;7,44;1,95;0
+567;125;S-1;34.7;31;M;31;C;NC;NO;NO;NO;NO;NO;NO;tabagismo;ward;2024-04-03;DENV1;NEG;NEG;6,26;3,87;35
+606;125;S-3;33.6;86;M;31; ;;;;;;;;; ;NC;NEG;NEG;NEG;6,41;3,98; 
+204;132;S-1;41.9;13;M;33;C;A;NO;NO;NO;NO;NO;NO;NO;ward ;2024-03-12;DENV2;0;NEG;2,99;3,47;36
+245;132;S-2;39.8;37;M;33;C;A;NO;NO;NO;NO;NO;NO;NO;ward ;2024-03-12;NEG;NEG;NEG;3,56;3,59;0
+256;132;S-3;38.3;67;M;33;C;A;NO;NO;NO;NO;NO;NO;NO;ward ;2024-03-12;NEG;NEG;NEG;2,95;3,56;0
+188;135;S-1;35.1;70;F;51;B;B;NO;NO;NO;NO;NO;NO;NC;ward ;2025-03-07;DENV1;0;NEG;6,98;2,45;29
+209;135;S-2;36.0;175;F;51;B;B;NO;NO;NO;NO;NO;NO;NC;ward ;2025-03-07;NEG;NEG;NEG;7,15;1,91;0
+165;138;S-1;30.1;46;F;52;C;B;YES;NO;NO;NO;NO;NO;NC;ward;2024-03-09;DENV1;0;NEG;3,12;2,82;29
+173;138;S-2;32.4;43;F;52;C;B;YES;NO;NO;NO;NO;NO;NC;ward;2024-03-09;DENV1;NEG;NEG;3,68;1,84;31
+214;138;S-3;30.1;87;F;52;C;B;YES;NO;NO;NO;NO;NO;NC;ward;2024-03-09;DENV1;NEG;NEG;5,52;3,33;30
+200;143;S-1;24.6;81;F;73;C;NC;YES;YES;NO;NO;YES;NO;NO;ward;2025-03-12;NEG;NEG;NEG;0,31;3,38;0
+249;143;S-2;27.6;107;F;73;C;NC;NC;NC;NC;NC;NC;NC;NC;NC;NC;NEG;NEG;NEG;0,33;3,16;0
+280;143;S-3;29.2;129;F;73;C;NC;NC;NC;NC;NC;NC;NC;NC;NC;NC;NEG;NEG;NEG;0,33;4,33;0
+341;143;S-4;29.1;254;F;73;C;NC;NC;NC;NC;NC;NC;NC;NC;NC;NC;NEG;NEG;NEG;0,35;3,89;0
+149;144;S-1;34.4;52;F;21;C;A;NO;NO;NO;NO;NO;NO;Bronquite na infância;ward ;2024-03-07;DENV1;0;NEG;3,41;1,25;29
+181;144;S-2;32.8;91;F;21;C;A;NO;NO;NO;NO;NO;NO;Bronquite na infância;ward ;2024-03-07;NEG;NEG;NEG;2,98;1,87;0
+217;144;S-3;33.9;223;F;21;C;A;NO;NO;NO;NO;NO;NO;Bronquite na infância;ward ;2024-03-07;NEG;NEG;NEG;5,11;3,47;0
+477;152;S-1;25.6;29;M;87;C;NC;YES;NO;YES;NO;NO;NO;hérnia de disco e hérnia hiatal;ward;2024-03-24;DENV1;0;0;3,44;2,76;22
+529;152;S-4;27.4;27;;87;C;;;;;;;;;;2024-03-24;NEG;NEG;NEG;5,03;2,93; 
+193;157;S-1;29.4;66;F;91;B;B;YES;YES;YES;YES;NO;NO;"FA; ICFEP; IAM prévio com stente farmacológico (2019); hipertensão pulmonar; DRC";icu;2024-03-12;NEG;NEG;NEG;0,5;0,34;0
+144;161;S-1;33.8;46;F;42;C;A;NO;NO;NO;NO;NO;NO;NC;ward ;2024-03-08;DENV1/DENV2;0;0;6,69;1,23;27
+176;161;S-2;34.1;101;F;42;C;A;NO;NO;NO;NO;NO;NO;NC;ward ;2024-03-08;NEG;NEG;NEG;6,89;1,85;0
+75;163;S-1;29.6;31;F;27;C;A;NO;NO;NO;NO;NO;NO; Sífilis positivo;ward ;2024-03-06;DENV1;0;NEG;3,27;3,23;30
+137;163;S-2;30.3;31;F;27;C;A;NO;NO;NO;NO;NO;NO; Sífilis positivo;ward ;2024-03-06;NEG;NEG;NEG;7,62;1,19;0
+158;163;S-3;33.0;77;F;27;C;A;NO;NO;NO;NO;NO;NO; Sífilis positivo;ward ;2024-03-06;NEG;NEG;NEG;7,55;1,77;0
+241;163;S-4;34.6;150;F;27;C;A;NO;NO;NO;NO;NO;NO; Sífilis positivo;ward ;2024-03-06;NEG;NEG;NEG;7,87;3,14;0
+242;164;S-1;38.9;35;F;80;C;B;NO;NO ;NO;NO;YES;NO;Glaucoma;ward ;2024-03-11;DENV1;0;NEG;8,02;3,57;32
+258;164;S-2;38.4;44;F;80;C;B;;;;;;;;;NC;DENV1;NEG;NEG;7,95;3,61;33
+277;164;S-3;36.9;46;F;80;C;B;;;;;;;;;NC;NEG;NEG;NEG;8,94;4,88;0
+309;164;S-4;39.8;62;F;80;C;B;;;;;;;;;NC;NEG;NEG;NEG;9,23;4,58;0
+351;164;S-5;35.6;87;F;80;C;B;;;;;;;;;NC;NEG;NEG;NEG;8,69;4,75;0
+59;165;S-1;36.8;105;M;56;C;B;YES;NO;NO;NO;NO;NO;obesidade grau 3, ;ward;2024-03-02;DENV1;0;NEG;3,38;5,09;30
+90;165;S-2;40.7;133;M;56;C;B;YES;NO;NO;NO;NO;NO;obesidade grau 3, ;ward;2024-03-02;NEG;NEG;NEG;3,3;2,92;0
+6;171;S-2;29.0;107;F;32;C ;A;NO;NO;NO;NO;NO;NO;NO;ward ;2024-03-01;NEG;NEG;NEG;3,4;3,51;0
+37;171;S-1;26.7;105;F;32;C;A;NO;NO;NO;NO;NO;NO;NO;ward ;2024-03-01;NEG;NEG;NEG;3,41;2,89;0
+77;171;S-3;31.3;191;F;32;C ;A;NO;NO;NO;NO;NO;NO;NO;ward;2024-03-01;NEG;NEG;NEG;3,41;2,04;0
+110;171;S-4;33.0;196;F;32;C ;A;NO;NO;NO;NO;NO;NO;NO;ward;2024-03-01;DENV1;0;0;7,69;2,89;28
+202;180;S-1;30.9;47;M;81;B;NC;YES;NO ;YES;NO;YES;NO;uso de alopurionol ;ward;2025-03-13;NEG;NEG;NEG;0,27;2,89;0
+219;180;S-2;32.1;54;M;81;B;NC;YES;NO ;YES;NO;YES;NO;uso de alopurionol ;ward;2025-03-13;NEG;NEG;NEG;0,2;3,26;0
+271;180;S-3;27.5;54;M;81;B;NC;YES;NO ;YES;NO;YES;NO;uso de alopurionol ;ward;2025-03-13;NEG;NEG;NEG;0,35;3,22;0
+281;180;S-4;29.5;48;M;81;B;NC;YES;NO ;YES;NO;YES;NO;uso de alopurionol ;ward;2025-03-13;NEG;NEG;NEG;0,3;4,92;0
+313;180;S-5;34.1;42;M;81;B;NC;YES;NO ;YES;NO;YES;NO;uso de alopurionol ;ward;2025-03-13;NEG;NEG;NEG;0,21;4,77;0
+81;181;S-1;33.8;191;F;20;C;A;NO;NO ;NO;NO;NO;NO;NC;ward ;2024-03-09;DENV1;0;NEG;0,53;0,34;32
+63;187;S-1;37.4;23;M;64;C;B;NO;NO ;NO;Nâo ;NO;NO;Quadro psicotico e tuberculose 24 anos atras;icu;2024-03-05;DENV1;0;0;0,27;4;0
+74;187;S-2;35.2;41;M;64;C;B;NO;NO ;NO;Nâo ;NO;NO;Quadro psicotico e tuberculose 24 anos atras;icu;2024-03-05;NEG;NEG;NEG;0,3;3,36;0
+54;190;S-1;43.9;177;M;55;C;B;YES;YES;NO;YES;NO;NO;"Possível rinosinusite bacteriana, asma/DPOC; Internação por PAC há 2 anos; esplenectomia aos 19 dias; já fez uso de crack.";ward ;2024-03-01;DENV1;0;NEG;1,77;3,68;32
+25;194;S-1;38.5;76;M;55;B;B;YES;YES;NO;NO;NO;NO;BRD e HBAE;ward ;2024-02-28;DENV1;0;0;3,01;3,81;33
+52;194;S-2;37.9;87;M;55;B;B;YES;YES;NO;NO;NO;NO;BRD e HBAE;ward ;2024-02-28;Neg;NEG;NEG;3,41;3,3;0
+49;195;S-1;24.5;82;F;54;C;B;NO;NO;NO;NO;NO;YES;NC;ward ;2024-03-06;NEG;NEG;NEG;0,89;3,02;0
+513;198;S-1;32.6;74;F;36;C;B;NO;NO;NO;NO;NO;NO;NO;ward ;2024-04-04;DENV1;0;0;2,86;0,24;17
+578;198;S-2;30.0;39;F;36;C;B;NO;NO;NO;NO;NO;NO;NO;ward ;2024-04-04;DENV1;NEG;NEG;6,4;3,03;28
+599;198;S-3;16.5;56;F;36;C;B;NO;NO;NO;NO;NO;NO;NO;ward ;2024-04-04;DENV1;0;0;6,47;3,11;31
+20;199;S-2;36.0;77;F;53;C;B;YES;YES;YES;NO;NO;NO;sequela de meningite, escoliose importante, bronquite;ward;2024-03-01;DENV1/DENV2;0;NEG;3,26;2,92;35
+34;199;S-1;33.6;65;F;53;C;B;YES;YES;YES;NO;NO;NO;sequela de meningite, escoliose importante, bronquite;ward;2024-03-01;NEG;NEG;NEG;2,83;3,41;0
+41;199;S-3;35.3;164;F;53;C;B;YES;YES;YES;NO;NO;NO;sequela de meningite, escoliose importante, bronquite;ward;2024-03-01;NEG;NEG;NEG;2,74;3,32;0
+366;204;S-2;36.6;47;F;67;C;NC;;;;;;;;;2024-03-15;DENV1;0;NEG;1,85;1,55;21
+384;204;S-1;38.3;62;F;67;C;NC;;;;;;;;;2024-03-15;DENV1;NEG;NEG;1,94;0,3;16
+402;204;S-3;33.5;32;F;67;C;NC;;;;;;;;;2024-03-15;DENV1;NEG;NEG;3,1;2,56;25
+519;204;S-4;36.8;60;F;67;C;NC;YES;YES;YES;NO;NO;NO;valvopatia mitrasl;ward;2024-03-15;NEG;NEG;NEG;6,7;3,16;0
+554;204;S-5;33.6;66;F;67;C;NC;YES;YES;YES;NO;NO;NO;valvopatia mitrasl;ward;2024-03-15;NEG;NEG;NEG;5,93;3,58;0
+197;205;S-1;32.7;20;F;52;B;B;YES;NO ;NO;NO;NO;NO;Plaquetopenia basal;ward;2024-03-10;DENV1;0;NEG;7,58;2,95;32
+238;205;S-2;32.6;39;F;52;B;B;YES;NO ;NO;NO;NO;NO;Plaquetopenia basal;ward;2024-03-10;DENV1;NEG;NEG;7,71;2,23;27
+16;206;S-1;32.1;140;F;68;D;B ;NO ;NO ;NO ;NO ;NO ;NO ;Meningoencefalite, miocardite, pneumonia aspirativa, arritmia, ex-tabagismo;icu;2024-02-26;DENV1;0;NEG;3,42;2,98;0
+71;209;S-1;11.8;101;F;65;C;B;NO ;NO ;NO ;YES;NO ;NO ;Anemia, miocardiopatia dilatada, DRC;ward;2024-03-06;DENV1;0;0;0,99;3,07;12
+101;209;S-2;12.0;82;F;65;C;B;NO ;NO ;NO ;YES;NO ;NO ;Anemia, miocardiopatia dilatada, DRC;ward;2024-03-06;NEG;NEG;NEG;3,42;1,37;0
+143;209;S-3;12.4;138;F;65;C;B;NO ;NO ;NO ;YES;NO ;NO ;Anemia, miocardiopatia dilatada, DRC;ward;2024-03-06;NEG;NEG;NEG;2,76;1,54;0
+66;210;S-1;34.3;38;M;16;C;A;NO ;NO ;NO ;NO ;NO ;NO ;NC;ward;2024-03-07;DENV1;0;0;3,2;3,55;24
+127;210;S-2;34.7;56;M;16;C;A;NO ;NO ;NO ;NO ;NO ;NO ;NC;ward;2024-03-07;DENV1;0;0;6,88;1,39;27
+177;210;S-3;36.3;48;M;16;C;A;NO ;NO ;NO ;NO ;NO ;NO ;NC;ward;2024-03-07;DENV1;0;NEG;6,96;1,66;33
+292;215;S-1;35.5;59;F;65;C;B ;NO ;NO ;NO ;NO ;NO ;NO ;colecistectomia.;ward ;2024-03-13;DENV1;0;NEG;9,2;4,27;29
+88;219;S-1;33.3;186;F;66;C;B;YES;YES;YES;NO ;NO ;YES;"Infarto agudo do miocárdio em 2014 e 2018, DAC; obesidade; DRGE; insônia.";ward;2024-03-29;DENV1;0;NEG;2,36;3,16;0
+100;219;S-2;33.6;154;F;66;C;B;YES;YES;YES;NO ;NO ;YES;"Infarto agudo do miocárdio em 2014 e 2018, DAC; obesidade; DRGE; insônia.";ward;2024-03-29;DENV1;0;0;4,58;1,24;31
+141;219;S-3;33.9;165;F;66;C;B;YES;YES;YES;NO ;NO ;YES;"Infarto agudo do miocárdio em 2014 e 2018, DAC; obesidade; DRGE; insônia.";ward;2024-03-29;DENV1;0;0;4,12;1,39;32
+198;219;S-4;38.4;168;F;66;C;B;YES;YES;YES;NO ;NO ;YES;"Infarto agudo do miocárdio em 2014 e 2018, DAC; obesidade; DRGE; insônia.";ward;2024-03-29;NEG;NEG;NEG;3,81;3,65;0
+243;219;S-5;35.3;212;F;66;C;B;YES;YES;YES;NO ;NO ;YES;"Infarto agudo do miocárdio em 2014 e 2018, DAC; obesidade; DRGE; insônia.";ward;2024-03-29;NEG;NEG;NEG;3,95;4,1;0
+270;221;S-1;31.4;18;F;34;C;A;NO ;NO ;NO ;NO ;NO ;NO ;NO ;ward ;2024-03-12;DENV1;0;0;6,65;3,31;30
+288;221;S-2;33.0;76;F;34;C;A;NO ;NO ;NO ;NO ;NO ;NO ;NO ;ward ;2024-03-12;DENV1;NEG;NEG;7,01;4,9;32
+203;223;S-1;32.5;28;F;50;C;B ;NO ;NO ;NO ;NO;NO ;NO ;NO;ward ;2024-03-10;DENV1;0;0;5,25;3,48;33
+68;230;S-1;35.9;84;M;84;C;B ;YES;NO ;YES;YES;NO;NO;Fibrilação atrial;ward;2024-03-01;DENV1;0;NEG;3,46;2,61;32
+83;230;S-2;37.4;100;M;84;C;B ;YES;NO ;YES;YES;NO;NO;Fibrilação atrial;ward;2024-03-01;NEG;NEG;NEG;3,45;3,48;0
+96;230;S-3;38.4;126;M;84;C;B ;YES;NO ;YES;YES;NO;NO;Fibrilação atrial;ward;2024-03-01;NEG;NEG;NEG;7,86;1,53;0
+164;232;S-1;33.4;20;M;57;B;B;NO ;NO ;NO ;NO ;NO ;NO ;Tabagismo 42 maços/ano;ward;2024-03-12;DENV1;0;NEG;3,25;1,36;27
+190;232;S-2;32.5;13;M;57;B;B;NO ;NO ;NO ;NO ;NO ;NO ;Tabagismo 42 maços/ano;ward;2024-03-12;DENV1;NEG;NEG;2,09;2,33;24
+224;232;S-3;34.6;27;M;57;B;B;NO ;NO ;NO ;NO ;NO ;NO ;Tabagismo 42 maços/ano;ward;2024-03-12;NEG;NEG;NEG;7,65;2,94;0
+87;233;S-1;40.6;127;F;39;B;B ;YES;NO ;NO ;NO;NO;NO;NC;ward ;2024-03-02;DENV1;0;NEG;3,44;2,51;31
+2;242;S-1;28.8;171;F;76;B;A;YES;YES;YES;NO ;NO ;NO ;NO ;ward;2024-02-28;DENV1;0;NEG;3,16;4,32;31
+60;245;S-1;40.1;18;F;62;C;B;YES;YES;YES;NO;YES;YES;Hepatopatia crônica fibrosante, ;ward;2024-03-04;DENV2;0;0;0,52;2,95;32
+79;245;S-2;35.7;25;F;62;C;B;YES;YES;YES;NO;YES;YES;Hepatopatia crônica fibrosante, ;ward;2024-03-04;DENV2;0;0;1,48;3,39;33
+98;245;S-3;32.7;34;F;62;C;B;YES;YES;YES;NO;YES;YES;Hepatopatia crônica fibrosante, ;ward;2024-03-04;DENV2;0;0;3,5;1,29;33
+151;245;S-4;30.6;23;F;62;C;B;YES;YES;YES;NO;YES;YES;Hepatopatia crônica fibrosante, ;ward;2024-03-04;DENV2;0;NEG;3,03;1,79;36
+541;250;S-1;34.4;38;M;71;C;NC;YES;NO ;NO ;NO;YES;NO;NO ;ward ;2024-04-03;DENV1;0;0;0,23;3,41;33
+581;250;S-2;35.8;79;M;71;C;NC;YES;NO ;NO ;NO;YES;NO;NO ;ward ;2024-04-03;NEG;NEG;NEG;0,37;3,62;0
+248;252;S-1;25.5;37;M;16;NC;NC;NO;NO ;NO ;NO;NO;NO;Leishmaniose viceral;ward;NC;DENV1;0;NEG;1,15;3,81;31
+508;255;S-1;22.4;11;M;77;C;NC;YES;NO ;NO ;NO;NO;NO;"Epilepsia + ""problema de coluna""";ward;2024-03-30;NEG;NEG;NEG;7,11;2,23;0
+546;255;S-2;20.1;13;M;77;C;NC;YES;NO ;NO ;NO;NO;NO;"Epilepsia + ""problema de coluna""";ward;2024-03-30;DENV1;NEG;NEG;7,09;2,88;32
+502;266;S-1;39.3;23;M;65;B;NC;NO;NO;NO;Sífilis terciária e pitiríase versicolor;NO;NO;Sífilis terciária e pitiríase versicolor;ward;NC;NEG;NEG;NEG;5,96;2,92;0
+516;266;S-2;38.4;40;M;65;B;NC;NO;NO;NO;Sífilis terciária e pitiríase versicolor;NO;NO;Sífilis terciária e pitiríase versicolor;ward;NC;DENV1;0;0;5,68;3,21;29
+595;266;S-3;38.6;36;M;65;B;NC;NO;NO;NO;Sífilis terciária e pitiríase versicolor;NO;NO;Sífilis terciária e pitiríase versicolor;ward;NC;NEG;NEG;NEG;0,18;3,7;0
+19;267;S-1;42.6;24;M;54;C;B;YES;NO;NO;NO;NO ;NO ;Cirurgia para retirada de hérnia umbilical e inguinal bilateral;ward ;2024-03-01;DENV2;0;NEG;3,34;3,17;35
+468;268;S-1;29.5;12;M;75;C;NC;YES;YES;NO ;NO ;NO;NO;Demência;icu;2024-03-26;DENV2;0;0;4,05;3,12;34
+479;268;S-2;33.0;8;M;75;C;NC;YES;YES;NO ;NO ;NO;NO;Demência;icu;2024-03-26;NEG;NEG;NEG;5,1;3,09;0
+564;268;S-3;26.4;30;M;75;C;NC;YES;YES;NO ;NO ;NO;NO;Demência;icu;2024-03-26;NEG;NEG;NEG;2,67;3,63;0
+628;268;S-4;24.4;54;M;75;C;NC;YES;YES;NO ;NO ;NO;NO;Demência;icu;2024-03-26;NEG;NEG;NEG;1,94;3,5;0
+498;270;S-1;39.2;10;M;65;C;;;;;;;;;ward;NC;NEG;NEG;NEG;6,74;3,66;0
+526;270;S-2;32.2;24;M;65; ;;;;;;;;; ;NC;NEG;NEG;NEG;6,61;3,66;0
+213;271;S-1;40.5;58;M;65;C ;Hemodinamicamente estável, sem sinais de alarme;NO;NO;NO;NO;NO;NO;Etilismo esporádico;ward ;2025-03-08;DENV1;0;NEG;7,94;2,92;37
+235;271;S-2;40.5;84;M;65;C ;Hemodinamicamente estável, sem sinais de alarme;NO;NO;NO;NO;NO;NO;Etilismo esporádico;ward ;2025-03-08;DENV1;NEG;NEG;8;3,01;28
+28;275;S-1;32.4;136;M;62;C ;B;YES;NO;NO;NO;NO;NO;ex tabagista;ward;2024-03-01;NEG;NEG;NEG;0,86;3,77;0
+86;278;S-1;38.0;22;M;87;B;B;YES;NO;YES;NO;NO;NO;"DPOC; HPB";ward;2024-03-05;DENV1;0;NEG;3,38;3,18;32
+150;278;S-2;37.6;48;M;87;B;B;YES;NO;YES;NO;NO;NO;"DPOC; HPB";ward;2024-03-05;NEG;NEG;NEG;7,62;1,37;0
+244;279;S-1;27.7;128;M;74;C;B;YES;YES;NO;NO;NO;NO;Sífilis latente, pneumonia, DRC IIIB, amaurose unilateral, TEB;UTI;2024-03-12;NEG;NEG;NEG;0,16;0,2;0
+257;279;S-2;25.2;154;M;74;C;B;YES;YES;NO;NO;NO;NO;Sífilis latente, pneumonia, DRC IIIB, amaurose unilateral, TEB;UTI;2024-03-12;NEG;NEG;NEG;0,16;0,23;0
+340;279;S-3;23.3;239;M;74;C;B;YES;YES;NO;NO;NO;NO;Sífilis latente, pneumonia, DRC IIIB, amaurose unilateral, TEB;UTI;2024-03-12;NEG;NEG;NEG;0,17;0,32;0
+404;279;S-4;21.5;344;M;74;C;B;YES;YES;NO;NO;NO;NO;Sífilis latente, pneumonia, DRC IIIB, amaurose unilateral, TEB;UTI;2024-03-12;NEG;NEG;NEG;0,08;0,22;0
+301;285;S-1;38.1;59;M;69;C;B;YES;NO;NO;NO;NO;NO;HPB, DM;ward ;2024-03-15;DENV1;0;NEG;2,1;4,5;29
+138;288;S-1;39.4;26;M;15;C;B;NO;NO;NO;NO;NO;NO;Asma;ward ;2024-03-08;DENV1;0;0;7,18;1,29;24
+145;288;S-2;37.0;36;M;15;C;B;NO;NO;NO;NO;NO;NO;Asma;ward ;2024-03-08;DENV1;0;0;7,64;1,31;30
+168;288;S-3;40.6;55;M;15;C;B;NO;NO;NO;NO;NO;NO;Asma;ward ;2024-03-08;DENV1;NEG;NEG;7,54;1,64;33
+119;295;S-1;33.3;30;F;32;C;B;NO ;NO;NO;NO;NO;NO;Apendicectomia;icu;2024-03-05;DENV1;0;NEG;7,78;1,22;26
+221;295;S-2;35.1;220;F;32;C;B;NO ;NO;NO;NO;NO;NO;Apendicectomia;icu;2024-03-05;NEG;NEG;NEG;7,84;3,09;0
+29;298;S-2;29.8;21;F;27;C;A;NO;NO;NO;NO;NO;YES;NC;ward;2024-03-01;DENV1/DENV2;0;NEG;3,39;2,13;25
+32;298;S-1;28.7;25;F;27;C;A;NO;NO;NO;NO;NO;YES;NC;ward;2024-03-01;DENV1;0;0;3,43;2,45;35
+50;298;S-3;28.8;63;F;27;C;A;NO;NO;NO;NO;NO;YES;NC;ward;2024-03-01;DENV1;NEG;NEG;3,41;2,75;30
+61;298;S-4;29.3;152;F;27;C;A;NO;NO;NO;NO;NO;YES;NC;ward;2024-03-01;DENV1;0;0;3,38;2,52;29
+521;300;S-1;34.5;122;M;31;C;;;;;;;;;ward;NC;NEG;NEG;NEG;7,09;3,46;0
+550;302;S-2;40.4;7;M;35;C;;;;;;;;;ward;NC;NEG;NEG;NEG;6,43;3,88;0
+15;306;S-1;19.8;229;F;69;C;B;NO;NO;NO;NO;NO;NO;IRA KDIGO III, anemia à esclarecer;icu;2024-02-24;NEG;NEG;NEG;1,45;3,41;0
+537;311;S-1;32.0;30;F;22;C;;;;;;;;;ward;NC;DENV1;NEG;NEG;6,07;2,39;29
+76;318;S-1;32.4;106;F;50;C;A;NO;NO;NO;NO;NO;NO;NC;ward ;2024-03-04;DENV1;0;NEG;3,42;3,37;24
+530;322;S-1;35.5;66;M;70;B;;;;;;;;;ward ;;DENV1;0;0;0,23;3,44;33
+563;323;S-1;37.4;38;M;36;C;;;;;;;;;ward ;;DENV1;0;0;5,56;2,89;19
+584;323;S-2;40.1;29;M;36;C;;;;;;;;;ward ;NC;DENV1;0;0;6,37;3;25
+637;323;S-4;33.2;129;M;36;C;;;;;;;;;ward ;NC;NEG;NEG;NEG;6,41;3,08;0
+225;325;S-1;41.7;92;M;18;C;A;NO;NO;NO;NO;NO;NO;NO;ward ;2025-03-08;DENV1;0;0;7,74;3,16;30
+252;325;S-2;37.2;80;M;18;C;A;NO;NO;NO;NO;NO;NO;NO;ward ;2025-03-08;DENV1;0;NEG;7,34;3,31;30
+273;325;S-3;36.6;77;M;18;C;A;NO;NO;NO;NO;NO;NO;NO;ward ;2025-03-08;DENV1;NEG;NEG;8,06;3,32;34
+305;325;S-4;41.3;121;M;18;C;A;NO;NO;NO;NO;NO;NO;NO;ward ;2025-03-08;NEG;NEG;NEG;9,19;4,39;0
+14;326;S-1;47.6;187;M;31;NC;NC;NO;NO;NO;NO;NO;NO;HIV, Sífilis latente, Tuberculose;UTI;NC;DENV1;0;NEG;0,29;0,23;13
+267;329;S-1;35.1;65;F;18;C;B;NO;NO;NO;NO;NO;NO;asmática;ward;2024-03-12;DENV1;0;NEG;7,76;2,8;26
+274;329;S-2;30.4;113;F;18;C;B;NO;NO;NO;NO;NO;NO;asmática;ward;2024-03-12;DENV1;0;NEG;9;3,93;29
+40;336;S-1;27.5;56;F;43;D;A;NO;NO;NO;NO;NO;NO;NC;icu ;2024-03-04;DENV1;0;NEG;2,8;2,87;26
+113;336;S-2;28.6;97;F;43;D;A;NO;NO;NO;NO;NO;NO;NC;icu;2024-03-04;DENV1;0;0;6,07;1,19;30
+276;337;S-1;31.4;46;F;63;A;A;NO;NO;NO;NO;NO;NO;Bariatrica ;icu;2024-03-12;DENV1/DENV2;0;0;4,44;4,08;32
+308;337;S-2;32.8;82;F;63;A;A;NO;NO;NO;NO;NO;NO;Bariatrica ;icu;2024-03-12;NEG;NEG;NEG;4,85;3,98;0
+571;339;S-1;36.7;8;M;76;B;;;;;;;;; ward;NC;DENV2;0;0;3,85;3,74;36
+603;339;S-2;39.5;22;M;76;B;;;;;;;;; ward;NC;Neg;NEG;NEG;2,31;3,89;0
+639;339;S-3;35.0;41;M;76;B;;;;;;;;; ward;NC;NEG;NEG;NEG;2,23;3,42; 
+237;346;S-1;37.1;273;M;23;NC;NC;NO;NO;NO;NO;NO;NO;Privação de liberdade, HIV+, Tabagista, Usuário de drogas, Tuberculose recente;ward ;NC;DENV1;0;NEG;0,44;2,99;29
+72;351;S-1;28.0;101;F;32;B;B;YES;YES;YES;NO;YES;NO;"Doneça de Chagas; epilepsia; exposição a fogão de lenha.";ward ;2025-03-10;DENV1/DENV2;0;0;0,2;0,56;30
+106;351;S-2;36.0;112;F;32;B;B;YES;YES;YES;NO;YES;NO;"Doneça de Chagas; epilepsia; exposição a fogão de lenha.";ward ;2025-03-10;DENV1;0;0;0,42;0,65;15
+155;351;S-3;36.4;114;F;32;B;B;YES;YES;YES;NO;YES;NO;"Doneça de Chagas; epilepsia; exposição a fogão de lenha.";ward ;2025-03-10;DENV1;NEG;NEG;0,32;1,27;13
+180;351;S-4;34.4;79;F;32;B;B;YES;YES;YES;NO;YES;NO;"Doneça de Chagas; epilepsia; exposição a fogão de lenha.";ward ;2025-03-10;DENV1;NEG;NEG;0,56;1,3;16
+157;353;S-1;31.9;123;F;54;C;B;YES;NO;YES;NO;NO;NO;Pré-DM;ward ;2024-03-11;NEG;NEG;NEG;1,08;0,75;0
+218;353;S-2;36.4;157;F;54;C;B;YES;NO;YES;NO;NO;NO;Pré-DM;ward ;2024-03-11;NEG;NEG;NEG;0,25;0,19;0
+136;356;S-1;27.2;56;F;35;C;B;YES;NO;NO;NO;NO;YES;NC;icu;2024-03-04;DENV2;0;0;7,29;1,24;29
+172;359;S-1;28.8;76;F;93;C;Óbito;YES;NO;NO;NO;YES;NO;"Arritmia; DRC IV; artrite gotosa; incontinência urinária; obesidade; gonartrose bilateral; pneumonia aspirativa; história de CA de mama e AVC; alergia a penicilina; paciente sob cuidados paliativos";ward ;2025-03-12;NEG;NEG;NEG;0,29;1,72;0
+430;359;S-2;29.5;56;F;93;C;Óbito;YES;NO;NO;NO;YES;NO;"Arritmia; DRC IV; artrite gotosa; incontinência urinária; obesidade; gonartrose bilateral; pneumonia aspirativa; história de CA de mama e AVC; alergia a penicilina; paciente sob cuidados paliativos";ward ;2025-03-12;NEG;NEG;NEG;0,09;3,3;0
+269;362;S-2;29.9;10;F;67;C;B;YES;NO;NO;NO;NO;NO;NO;ward ;2025-03-14;DENV1;0;NEG;7,84;3,43;28
+275;362;S-1;31.5;49;F;67;C;B;YES;NO;NO;NO;NO;NO;NO;ward ;2025-03-14;Neg;NEG;NEG;8,99;4,83;0
+125;366;S-1;17.4;192;F;87;C;B;YES;YES;NO;NO;NO;NO;Doença ulcerosa péptica gástrica, pangastrite;ward;2024-03-03;DENV1;0;0;7,7;1,02;0
+199;366;S-2;22.2;248;F;87;C;B;YES;YES;NO;NO;NO;NO;Doença ulcerosa péptica gástrica, pangastrite;ward;2024-03-03;NEG;NEG;NEG;3,89;3,82;0
+254;366;S-3;22.6;302;F;87;C;B;YES;YES;NO;NO;NO;NO;Doença ulcerosa péptica gástrica, pangastrite;ward;2024-03-03;NEG;NEG;NEG;3,55;3,71;0
+560;370;S-1;38.3;88;F;61;C>B;NC;YES;YES;NC;YES;YES;YES;cardiopatia mitral reumática grave com hipertensão pulmonar secundária, cirrose hepática;ward ;2024-04-01;DENV1;0;0;6,23;2,4;28
+596;370;S-2;34.4;218;F;61;C>B;NC;YES;YES;NC;YES;YES;YES;cardiopatia mitral reumática grave com hipertensão pulmonar secundária, cirrose hepática;ward ;2024-04-01;DENV1;NEG;NEG;6,22;3,08;33
+687;370;S-3;34.2;195;F;61;C>B;NC;YES;YES;NC;YES;YES;YES;cardiopatia mitral reumática grave com hipertensão pulmonar secundária, cirrose hepática;ward ;2024-04-01;Neg;NEG;NEG;7,89;2,48;0
+107;374;S-2;28.3;51;F;35;C;B;NO;NO;NO;NO;NO;YES;NO;ward ;2024-03-08;DENV3;0;NEG;4,53;1,26;35
+108;374;S-1;28.9;37;F;35;C;B;NO;NO;NO;NO;NO;YES;NO;ward;2024-03-08;DENV1 /DENV3;0;0;4,19;1,2;31
+187;374;S-3;28.7;158;F;35;C;B;NO;NO;NO;NO;NO;YES;NO;ward;2024-03-08;NEG;NEG;NEG;4,5;3,44;0
+195;381;S-1;31.3;18;F;69;C;B;YES;NO;NO;NO;NO;NO;NO;ward ;2024-03-12;DENV1;NEG;NEG;5,08;3,37;35
+227;381;S-2;37.5;34;F;69;C;B;YES;NO;NO;NO;NO;NO;NO;ward ;2024-03-12;NEG;NEG;NEG;6,78;4,15;0
+7;383;S-1;40.4;150;M;63;C;B;YES;NO;YES;NO;NO;NO;Tabagista e etilista;ward ;2024-02-23;NEG;NEG;NEG;3,45;3,34;0
+126;385;S-1;39.8;35;M;57;C;B;YES;NO;YES;NO;NO;NO;SCA, etilismo;ward ;2024-03-08;DENV1;0;0;7,36;1,49;23
+153;385;S-2;39.2;35;M;57;C;B;YES;NO;YES;NO;NO;NO;SCA, etilismo;ward ;2024-03-08;DENV1;NEG;NEG;7,56;1,46;31
+160;385;S-3;38.8;65;M;57;C;B;YES;NO;YES;NO;NO;NO;SCA, etilismo;ward ;2024-03-08;NEG;NEG;NEG;7,49;1,38;0
+70;386;S-1;38.7;65;F;81;C;B;YES;NO;NO;NO;NO;NO;Suspeita de COVID;ward ;2024-03-07;DENV1;0;NEG;3,34;0,4;20
+174;391;S-1;24.6;130;M;31;D?;Óbito;NO;NO;NO;NO;NO;NO;Obesidade;icu;2024-03-04;DENV1;0;0;7,69;2,15;31
+102;393;S-1;35.9;260;F;68;C;B;YES;NO;NO;NO;NO;NO;IVP;ward ;2024-03-07;DENV1;0;NEG;7,56;1;30
+272;394;S-2;40.5;67;M;61;C;B;YES;NO;NO;NO;YES;NO;obesidade;icu;2024-03-14;DENV1;0;NEG;6,65;1,85;33
+299;394;S-1;40.1;59;M;61;C;B;YES;NO;NO;NO;YES;NO;obesidade;icu;2024-03-14;DENV1;NEG;NEG;4,88;1,94;34
+304;394;S-3;41.9;80;M;61;C;B;YES;NO;NO;NO;YES;NO;obesidade;icu;2024-03-14;NEG;NEG;NEG;0,42;0,16;0
+246;398;S-1;28.2;93;M;75;C;B;YES;NO;YES;NO;NO;NO;PARKISON, AVEI PRÉVIO;ward ;2024-03-10;DENV1;0;NEG;0,37;2,73;32
+48;400;S-1;28.8;50;M;61;C;B;YES;NO;YES;NO;NO;NO;Linfoma em 1999;icu;2024-03-06;NEG;NEG;NEG;0,26;3,11;0
+73;400;S-2;29.4;59;M;61;C;B;YES;NO;YES;NO;NO;NO;Linfoma em 1999;icu;2024-03-06;Neg;NEG;NEG;0,18;3,89;0
+103;400;S-3;33.4;71;M;61;C;B;YES;NO;YES;NO;NO;NO;Linfoma em 1999;icu;2024-03-06;DENV1;0;0;0,52;1,79;31
+140;400;S-4;30.6;82;M;61;C;B;YES;NO;YES;NO;NO;NO;Linfoma em 1999;icu;2024-03-06;NEG;NEG;NEG;0,53;1,32;0
+597;404;S-1;32.6;9;F;31;C;;;;;;;;;ward;NC;DENV2;0;0;5,35;3,65;34
+627;404;S-2;26.2;46;F;31;C;;;;;;;;;ward;NC;NEG;NEG;NEG;4,7;4,1; 
+661;404;S-4;23.0;149;F;31;C;;;;;;;;;ward ;NC;Neg;NEG;NEG;4,55;4,1;0
+279;406;S-1;25.8;37;F;69;C;B;YES;YES;NO;NO;NO;NO;NO;ward ;2024-03-11;DENV1;0;NEG;5,98;4,94;34
+311;406;S-2;18.9;35;F;69;C;B;YES;YES;NO;NO;NO;NO;NO;ward ;2024-03-11;NEG;NEG;NEG;5,59;4,81;0
+569;407;S-1;33.5;13;F;23;B;;;;;;;;;ward ;NC;DENV1/DENV2;0;0;5,74;3,56;32
+582;407;S-2;40.2;13;;;;;;;;;;;;;;;;;;;29
+602;407;S-3;36.3;43;F;23; ;;;;;;;;; ;NC;DENV2;0;0;6,03;3,98;35
+4;409;S-1;19.7;92;F;65;C;B;NO;NO;NO;NO;NO;NO;Epilepsia, FA, aneurisma cerebral em 2021 HJXXIII, IC Chagasica, Sequela AVE , b talassemia , anemia cronica (Hb ~9).;icu;2024-02-28;DENV1;0;NEG;3,42;3,04;31
+598;413;S-1;33.3;48;M;52;D;NC;NO;NO;NO;NO;NO;NO;Distrofia Miotonica de Steinert;ward ;2024-03-26;DENV1;0;0;5,89;3,76;34
+623;413;S-3;14.7;54;M;52;D;NC;NO;NO;NO;NO;NO;NO;Distrofia Miotonica de Steinert;ward ;2024-03-26;NEG;NEG;NEG;5,51;4,07; 
+625;413;S-2;32.7;35;M;52;D;NC;NO;NO;NO;NO;NO;NO;Distrofia Miotonica de Steinert;ward ;2024-03-26;NEG;NEG;NEG;5,51;3,82; 
+704;413;S-4;30.1;60;M;52;D;NC;NO;NO;NO;NO;NO;NO;Distrofia Miotonica de Steinert;ward ;2024-03-26;Neg;NEG;NEG;5,82;3,97;0
+95;416;S-1;36.0;118;F;36;B;B;YES;NO;YES;NO;NO;NO;Etilista e DPOC;ward;2025-03-08;Neg;NEG;NEG;1,31;1,25;0
+116;416;S-2;38.3;98;F;36;B;B;YES;NO;YES;NO;NO;NO;Etilista e DPOC;ward;2025-03-08;NEG;NEG;NEG;1,32;1,39;0
+134;416;S-3;33.5;122;F;36;B;B;YES;NO;YES;NO;NO;NO;Etilista e DPOC;ward;2025-03-08;NEG;NEG;NEG;2,21;1,33;0
+64;418;S-1;33.6;93;M;87;C;B;YES;YES;YES;NO;NO;NO;"Diarreia; IRA KDIGO III; ITU; HAS; DMNIR; dislipidemia; doença de Parknson; deficiência auditiva; herpes zoster em região da fac em 02/2024";ward ;2024-03-07;DENV1;NEG;NEG;7,43;1,52;15
+185;418;S-2;31.5;98;M;87;C;B;YES;YES;YES;NO;NO;NO;"Diarreia; IRA KDIGO III; ITU; HAS; DMNIR; dislipidemia; doença de Parknson; deficiência auditiva; herpes zoster em região da fac em 02/2024";ward ;2024-03-07;NEG;NEG;NEG;8,05;2,57;0
+220;418;S-3;30.3;214;M;87;C;B;YES;YES;YES;NO;NO;NO;"Diarreia; IRA KDIGO III; ITU; HAS; DMNIR; dislipidemia; doença de Parknson; deficiência auditiva; herpes zoster em região da fac em 02/2024";ward ;2024-03-07;DENV1;NEG;NEG;8,11;2,76;33
+23;420;S-1;29.0;32;M;31;C;B;NO;NO;NO;NO;NO;NO;Alergia a plasil (reação);ward;2024-03-02;DENV1;0;NEG;2,76;3,86;30
+36;420;S-2;29.6;45;M;31;C;B;NO;NO;NO;NO;NO;NO;Alergia a plasil (reação);ward;2024-03-02;NEG;NEG;NEG;2,97;3,81;0
+55;420;S-3;30.7;108;M;31;C;B;NO;NO;NO;NO;NO;NO;Alergia a plasil (reação);ward;2024-03-02;Neg;NEG;NEG;2,96;3,95;0
+121;424;S-1;30.6;59;F;27;C;B;NO;NO;NO;NO;NO;YES;NC;ward ;2024-03-11;DENV1;0;NEG;7,56;1,04;31
+607;436;S-1;18.2;26;M;53;C;;;;;;;;;ward ;NC;NEG;NEG;NEG;1,01;4,14;0
+640;436;S-3;35.0;34;M;53;NC;;;;;;;;;;;NEG;NEG;NEG;4,3;3,91; 
+643;436;S-2;33.4;17;M;53;C;;;;;;;;;ward ;NC;NEG;NEG;NEG;4,48;3,98; 
+656;436;S-4;30.5;53;M;53;C;;;;;;;;;ward ;NC;Neg;NEG;NEG;4,03;3,9;0
+65;444;S-1;31.0;103;F;53;C;B;NO;NO;NO;NO;NO;NO;"Colecistite alitiáisica; suspeita de miocardite";ward;2024-03-03;DENV1;0;NEG;3,32;3,46;28
+231;444;S-2;34.5;59;F;53;C;B;NO;NO;NO;NO;NO;NO;"Colecistite alitiáisica; suspeita de miocardite";ward;2024-03-03;NEG;NEG;NEG;7,61;3;0
+26;451;S-1;33.8;89;M;52;C;C;YES;NO;NO;NO;NO;NO;FAARV paroxística controlada;icu;2024-02-28;NEG;NEG;NEG;3,43;3,13;0
+263;452;S-1;37.1;43;M;36;C;A;NO;NO;NO;NO;NO;NO;NO;ward;2024-03-11;DENV1;0;NEG;7,08;3,36;27
+284;452;S-2;35.1;55;M;36;C;A;NO;NO;NO;NO;NO;NO;NO;ward;2024-03-11;DENV1;0;NEG;8,19;4,36;32
+316;452;S-3;35.4;87;M;36;C;A;NO;NO;NO;NO;NO;NO;NO;ward;2024-03-11;NEG;NEG;NEG;6,92;4,53;0
+186;453;S-1;36.3;69;M;66;B;B;YES;NO;YES;YES;NO;NO;FA crônica;icu;2024-03-11;DENV1;0;NEG;0,29;3,18;33
+194;455;S-1;38.7;15;M;50;C;B;NO;NO;NO;NO;NO;NO;NO;ward;2024-03-12;DENV1;0;0;6,65;3,46;30
+240;455;S-2;37.0;28;M;50;C;B;NO;NO;NO;NO;NO;NO;NO;ward;2024-03-12;DENV1;NEG;NEG;7,01;3,21;29
+297;455;S-3;36.2;71;M;50;C;B;NO;NO;NO;NO;NO;NO;NO;ward;2024-03-12;DENV1;NEG;NEG;7,3;4,6;33
+293;456;S-1;37.2;34;M;52;B;A;NO;NO;NO;NO;NO;NO;NO;ward;2024-03-12;DENV1/DENV2;0;NEG;9,46;3,8;28
+325;456;S-2;39.4;47;M;52;B;A;NO;NO;NO;NO;NO;NO;NO;;2024-03-12;NEG;NEG;NEG;9,34;3,75;0
+47;457;S-1;29.2;89;F;44;B;A;NO;NO;NO;NO;NO;NO;"Paciente, antes da admissão, apresentava dengue grupo C; deu entrada no hospital já no grupo B";ward;2024-03-04;DENV1;0;0;1,58;3,05;26
+69;460;S-1;45.1;27;F;44;C;B;NO;NO;NO;NO;NO;NO;"Obesidade; paciente relata aumento da PA sempre em momentos de estresse";ward;2024-03-05;DENV1;0;0;3,15;2,4;28
+117;460;S-2;40.8;54;F;44;C;B;NO;NO;NO;NO;NO;NO;"Obesidade; paciente relata aumento da PA sempre em momentos de estresse";ward;2024-03-05;DENV1;0;0;7,53;1,33;29
+148;460;S-3;40.1;96;F;44;C;B;NO;NO;NO;NO;NO;NO;"Obesidade; paciente relata aumento da PA sempre em momentos de estresse";ward;2024-03-05;DENV1;NEG;NEG;7,61;1,52;33
+282;463;S-1;35.2;77;F;49;C;B;YES;NO;NO;NO;NO;NO;obesidade;ward;2024-03-11;DENV1;0;NEG;8,7;4,6;36
+262;464;S-1;39.9;120;F;38;C;C;NO;NO;NO;NO;NO;NO;NO;ward ;2024-03-14;NEG;NEG;NEG;0,33;2,92;0
+291;464;S-2;36.9;98;F;38;C;C;NO;NO;NO;NO;NO;NO;NO;ward ;2024-03-14;NEG;NEG;NEG;0,23;4,52;0
+349;464;S-3;37.1;69;F;38;C;C;NO;NO;NO;NO;NO;NO;NO;ward ;2024-03-14;NEG;NEG;NEG;0,21;4,19;0
+360;464;S-4;39.6;158;F;38;C;C;NO;NO;NO;NO;NO;NO;NO;ward ;2024-03-14;NEG;NEG;NEG;0,25;4,39;0
+171;470;S-1;27.6;45;F;62;C;B;YES;NO;NO;NO;YES;NO;NC;ward;2024-03-10;DENV1;0;NEG;7,37;1,75;33
+266;474;S-2;33.2;40;F;28;C;A;NO;NO;NO;NO;NO;NO;NO;ward ;2024-03-13;DENV1;0;NEG;4,84;3,34;30
+268;474;S-1;32.2;49;F;28;C;A;NO;NO;NO;NO;NO;NO;NO;ward ;2024-03-13;NEG;NEG;NEG;4,19;3,35;0
+318;474;S-3;33.2;145;F;28;C;A;NO;NO;NO;NO;NO;NO;NO;ward ;2024-03-13;NEG;NEG;NEG;3,83;3,87;0
+331;474;S-4;35.4;236;F;28;C;A;NO;NO;NO;NO;NO;NO;NO;ward ;2024-03-13;NEG;NEG;NEG;3,12;4,56;0
+135;477;S-1;35.9;48;M;61;C ;B;NO;NO;NO;NO;NO;NO;cardiopata, 3 IAM (ultimo 2008), SIC;icu;2024-03-02;DENV1;0;0;2,4;1,4;31
+191;477;S-2;32.6;33;M;61;C ;B;NO;NO;NO;NO;NO;NO;cardiopata, 3 IAM (ultimo 2008), SIC;icu;2024-03-02;DENV1;0;NEG;1,74;3,77;31
+260;477;S-3;32.7;35;M;61;C ;B;NO;NO;NO;NO;NO;NO;cardiopata, 3 IAM (ultimo 2008), SIC;icu;2024-03-02;NEG;NEG;NEG;1,96;3,43;0
+278;477;S-4;35.9;47;M;61;C ;B;NO;NO;NO;NO;NO;NO;cardiopata, 3 IAM (ultimo 2008), SIC;icu;2024-03-02;Neg;NEG;NEG;1,6;4,73;0
+310;477;S-5;38.0;46;M;61;C ;B;NO;NO;NO;NO;NO;NO;cardiopata, 3 IAM (ultimo 2008), SIC;icu;2024-03-02;NEG;NEG;NEG;1,76;4,69;0
+347;477;S-6;32.7;48;M;61;C ;B;NO;NO;NO;NO;NO;NO;cardiopata, 3 IAM (ultimo 2008), SIC;icu;2024-03-02;DENV1;0;NEG;1,63;4,73;37
+359;477;S-7;31.5;68;M;61;C ;B;NO;NO;NO;NO;NO;NO;cardiopata, 3 IAM (ultimo 2008), SIC;icu;2024-03-02;NEG;NEG;NEG;1,61;4,67;0
+169;480;S-1;31.4;16;M;86;B;B;YES;YES;YES;NO;NO;NO;Alzheimer, Esquizofrenia, Infarto, Ex-tabagista;ward;2024-03-11;DENV1;NEG;NEG;2,08;1,42;27
+210;480;S-2;34.5;19;M;86;B;B;YES;YES;YES;NO;NO;NO;Alzheimer, Esquizofrenia, Infarto, Ex-tabagista;ward;2024-03-11;NEG;NEG;NEG;6,54;3,52;0
+234;480;S-3;35.7;25;M;86;B;B;YES;YES;YES;NO;NO;NO;Alzheimer, Esquizofrenia, Infarto, Ex-tabagista;ward;2024-03-11;NEG;NEG;NEG;6,88;3,6;0
+261;480;S-4;34.4;40;M;86;B;B;YES;YES;YES;NO;NO;NO;Alzheimer, Esquizofrenia, Infarto, Ex-tabagista;ward;2024-03-11;NEG;NEG;NEG;7,06;3,34;0
+290;480;S-5;32.3;50;M;86;B;B;YES;YES;YES;NO;NO;NO;Alzheimer, Esquizofrenia, Infarto, Ex-tabagista;ward;2024-03-11;NEG;NEG;NEG;7,69;4,72;0
+289;482;S-1;37.1;16;M;70;B;A;NO;NO;NO;NO;NO;NO;NO;ward ;2024-03-12;DENV1;0;NEG;1,59;4,67;29
+321;482;S-2;37.6;19;M;70;B;A;NO;NO;NO;NO;NO;NO;NO;ward ;2024-03-12;NEG;NEG;NEG;2,29;4,89;0
+353;482;S-3;37.6;35;M;70;B;A;NO;NO;NO;NO;NO;NO;NO;ward ;2024-03-12;DENV1;0;NEG;2,49;4,36;29
+302;488;S-1;32.7;76;F;27;C;Paciente transferido para HJK;NO;NO;NO;NO;NO;NO;etilista, tabagista, uso abusivo de drogas, doença ulcerosa;icu;2024-03-10;DENV1;0;NEG;8,08;4,33;29
+265;492;S-1;28.0;54;F;54;C;B;NO;NO;NO;NO;YES;NO;NO;ward ;2024-03-12;DENV1;0;NEG;7,66;2,89;29
+295;492;S-2;26.5;72;F;54;C;B;NO;NO;NO;NO;YES;NO;NO;ward ;2024-03-12;NEG;NEG;NEG;8,68;4,32;0
+327;492;S-3;23.9;58;F;54;C;B;NO;NO;NO;NO;YES;NO;NO;ward ;2024-03-12;DENV1;NEG;NEG;9,1;4,25;30
+579;496;S-1;27.3;24;F ;65;B;B;NO;NO;NO;NO;YES;NO;LLC desde 2012, inicio QT com Clorabucil em jan/2024;ward ;2024-04-07;DENV1;0;0;0,34;1,7;15
+629;496;S-2;28.6;15;F ;65;B;B;NO;NO;NO;NO;YES;NO;LLC desde 2012, inicio QT com Clorabucil em jan/2025;ward ;2024-04-07;DENV1;0;0;4,84;3,56;29
+693;496;S-3;30.3;45;F ;65;B;B;NO;NO;NO;NO;YES;NO;LLC desde 2012, inicio QT com Clorabucil em jan/2026;ward ;2024-04-07;NEG;NEG;NEG;4,26;3,58;0
+22;499;S-1;29.7;112;F;13;C;A;NO;NO;NO;NO;NO;NO;NC;ward ;2024-03-06;DENV1;0;0;1,25;0,7;16
+42;499;S-2;34.9;111;F;13;C;A;NO;NO;NO;NO;NO;NO;NC;ward ;2024-03-06;DENV1;NEG;NEG;3,27;2,47;30
+93;499;S-3;30.8;110;F;13;C;A;NO;NO;NO;NO;NO;NO;NC;ward ;2024-03-06;DENV1 /DENV3;0;0;7,79;0,97;29
+17;501;S-1;32.0;150;F;45;B;A;YES;YES;NO;YES;NO;NO;NO;ward;2024-03-02;NEG;NEG;NEG;0,39;3,29;0
+56;501;S-2;32.5;160;F;45;B;A;YES;YES;NO;YES;NO;NO;NO;ward;2024-03-02;Neg;NEG;NEG;0,56;3,53;0
+250;502;S-1;34.1;25;F;23;C;B;NO;NO;NO;NO;NO;NO;NO;ward ;2024-03-13;DENV1;0;NEG;7,16;3,35;27
+283;502;S-2;35.6;29;F;23;C;B;NO;NO;NO;NO;NO;NO;NO;ward ;2024-03-13;NEG;NEG;NEG;8,67;4,83;0
+355;502;S-3;33.7;81;F;23;C;B;NO;NO;NO;NO;NO;NO;NO;ward ;2024-03-13;DENV1;0;NEG;7,34;4,31;29
+97;505;S-1;33.9;32;F;20;B;A;NO;NO;NO;NO;NO;YES;NC;ward ;2024-03-09;DENV1;0;NEG;3,26;1,18;23
+99;505;S-2;34.9;39;F;20;B;A;NO;NO;NO;NO;NO;YES;NC;ward ;2024-03-09;DENV1;0;0;3,66;1,48;25
+131;505;S-3;36.4;40;F;20;B;A;NO;NO;NO;NO;NO;YES;NC;ward ;2024-03-09;DENV1;0;NEG;3,24;1,29;28
+166;505;S-4;33.8;53;F;20;B;A;NO;NO;NO;NO;NO;YES;NC;ward ;2024-03-09;DENV1;0;NEG;2,47;1,35;30
+133;509;S-1;29.7;106;F;31;C;A;NO;NO;NO;NO;NO;NO;Etilismo;ward ;2024-03-04;DENV1;0;0;4,82;1,22;24
+167;509;S-2;28.7;202;F;31;C;A;NO;NO;NO;NO;NO;NO;Etilismo;ward ;2024-03-04;NEG;NEG;NEG;4,64;2,05;0
+35;510;S-1;30.9;47;F;25;C;A;NO;NO;NO;NO;NO;NO;NC;ward ;2024-02-29;DENV1;0;NEG;3,15;2,94;24
+216;511;S-1;33.3;56;F;26;C;B;NO;NO;NO;NO;YES;NO;Trissomia do 21;icu;2024-03-08;DENV1;0;NEG;7,93;2,94;32
+233;511;S-2;43.3;57;F;26;C;B;NO;NO;NO;NO;YES;NO;Trissomia do 21;icu;2024-03-08;DENV1;NEG;NEG;8,06;2,81;32
+285;516;S-1;31.2;33;M;25;B;A;NO;NO;NO;NO;NO;NO;NO;ward ;2024-03-14;DENV1;0;NEG;9,23;4,23;33
+163;518;S-1;35.3;25;M;54;C;A;YES;NO;NO;NO;NO;NO;"Tabagismo ativo 1 maço/dia; bacteremia";ward ;2024-03-09;DENV1;0;NEG;7,46;1,73;32
+192;518;S-2;35.5;25;M;54;C;A;YES;NO;NO;NO;NO;NO;"Tabagismo ativo 1 maço/dia; bacteremia";ward ;2024-03-09;DENV1;0;NEG;7,96;3,8;33
+226;518;S-3;41.8;33;M;54;C;A;YES;NO;NO;NO;NO;NO;"Tabagismo ativo 1 maço/dia; bacteremia";ward ;2024-03-09;NEG;NEG;NEG;8;3,27;0
+286;518;S-4;35.0;47;M;54;C;A;YES;NO;NO;NO;NO;NO;"Tabagismo ativo 1 maço/dia; bacteremia";ward ;2024-03-09;NEG;NEG;NEG;9,07;4,63;0
+356;518;S-5;35.2;47;M;54;C;A;YES;NO;NO;NO;NO;NO;"Tabagismo ativo 1 maço/dia; bacteremia";ward ;2024-03-09;NEG;NEG;NEG;8,79;4,42;0
+361;518;S-6;32.7;36;M;54;C;A;YES;NO;NO;NO;NO;NO;"Tabagismo ativo 1 maço/dia; bacteremia";ward ;2024-03-09;NEG;NEG;NEG;9,26;4,64;0
+111;524;S-2;35.6;26;F;79;C;B;YES;NO;YES;NO;YES;YES;Tabagismo ativo, DPOC;ward ;2024-03-03;DENV1;0;NEG;7,03;1,38;27
+112;524;S-1;34.9;26;F;79;C;B;YES;NO;YES;NO;YES;YES;Tabagismo ativo, DPOC;ward ;2024-03-03;DENV1;0;0;6,46;1,43;27
+89;526;S-1;39.7;176;M;64;B;B;YES;NO;NO;NO;NO;NO;HIV em bom controle;ward ;2024-03-05;DENV1;0;NEG;3,5;3,93;31
+58;527;S-1;32.7;83;F;53;C;B;YES;Nao;NO;NO;NO;NO;NC;ward ;2024-02-22;DENV2;0;NEG;1,32;3,57;31
+80;527;S-2;33.5;151;F;53;C;B;YES;Nao;NO;NO;NO;NO;NC;ward ;2024-02-22;DENV2;0;0;1,15;3,61;33
+114;527;S-3;32.8;179;F;53;C;B;YES;Nao;NO;NO;NO;NO;NC;ward ;2024-02-22;DENV2;0;0;1,83;1,38;33
+646;529;S-1;39.2;26;M;26;C ;;;;;;;;;;NC;NEG;NEG;NEG;6,84;4,04;0
+646;529;S-2;31.9;97;M;26;;;;;;;;;;;NC;NEG;NEG;NEG;2,17;3,88;0
+646;529;S-4;37.1;130;M;26;B;;;;;;;;;;NC;NEG;NEG;NEG;1,87;3,63;0
+646;529;S-5;38.3;185;M;26;;;;;;;;;;;NC;NEG;NEG;NEG;1,3;4,01;0
+655;529;S-3;37.4;101;M;26;C ;;;;;;;;;;NC;Neg;NEG;NEG;2,21;3,98; 
+690;529;S-6;42.2;219;M;26;;;;;;;;;;;NC;DENV2;NEG;NEG;1,36;4,03;0
+207;532;S-1;41.2;55;M;49;B;A;NO;NO;NO;NO;NO;NO;NO;ward ;2024-03-08;NEG;NEG;NEG;5,96;3,71;32
+228;532;S-2;40.8;105;M;49;B;A;NO;NO;NO;NO;NO;NO;NO;ward ;2024-03-08;DENV1;NEG;NEG;7,7;3,25;30
+503;538;S-2;35.6;80;M;58; ;;;;;;;;; ;NC;NEG;NEG;NEG;0,14;2,55;0
+532;538;S-3;36.6;51;M;58; ;;;;;;;;; ;NC;NEG;NEG;NEG;0,19;3,02;0
+561;538;S-5;34.4;134;M;58; ;;;;;;;;; ;NC;NEG;NEG;NEG;0,16;3,89;0
+589;538;S-6;38.6;228;M;58; ;;;;;;;;; ;NC;NEG;NEG;NEG;0,2;3,47;0
+33;539;S-1;35.4;17;M;53;B;A;NO;NO;NO;NO;NO;NO;Alérgico à penicilina G benzatina;ward;2024-03-01;DENV1;0;NEG;1,87;2,94;31
+57;544;S-1;31.3;29;F;17;C;B;;;;;;;;ward;NC;NEG;NEG;NEG;3,4;2,74;0
+67;544;S-2;29.4;102;F;17;C;B;;;;;;;;ward;NC;NEG;NEG;NEG;3,4;2,85;0
+251;547;S-1;39.6;20;M;22;C;NC;NO;NO;NO;NO;NO;NO;situação de rua, usuário de drogas;ward;2024-02-02;DENV2;0;NEG;0,76;3,13;26
+296;547;S-2;38.7;22;M;22;C;B;NO;NO;NO;NO;NO;NO;situação de rua, usuário de drogas;ward;2024-02-02;DENV1/DENV2;NEG;NEG;1,28;5,04;27
+182;548;S-1;31.5;5;F;57;C;B;YES;NO;NO;NO;YES;NO;NO;ward;2024-03-08;DENV1;0;NEG;7,55;1,92;26
+212;548;S-2;32.1;40;F;57;C;B;YES;NO;NO;NO;YES;NO;NO;ward;2024-03-08;NEG;NEG;NEG;7,16;3,28;0
+229;548;S-3;29.6;111;F;57;C;B;YES;NO;NO;NO;YES;NO;NO;ward;2024-03-08;NEG;NEG;NEG;7,54;3,05;0
